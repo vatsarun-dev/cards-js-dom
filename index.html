@@ -3,37 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Inventory Manager</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main>
-    <section class="page1">
-        <div class="container">
-            <div class="img">
-            <img src="./assets/image.png" alt=""></div>
-            <div class="item">
-            <form >   
-            <input type="text" placeholder="Item name">
-            <input type="number" placeholder="Item id">
-            <input type="number" placeholder="Quantity">
-            <select name="Category" id="">
-                <option value="Electronics">Electronics</option>
-                <option value="Food">Food</option>
-                <option value="Kitchen">Kitchen</option>
-                <option value="Home Appliances">Home Appliances</option>
-                <option value="Mobile">Mobile</option>
-            </select>
-            <input type="number" placeholder="Price">
-            <input type="text" placeholder="Selling Price"></div>
-            <div class="btn"><button>Add item</button></div>
-        </div></form> 
+        <section class="page1">
+            <div class="container">
+                <div class="hero">
+                    <div class="img">
+                        <img src="./assets/image.png" alt="Inventory brand icon">
+                    </div>
+                    <div class="hero-text">
+                        <h1>Inventory Control Panel</h1>
+                        <p>Track stock, organize categories, and update items in real time.</p>
+                    </div>
+                </div>
 
-        <div class="container2">
-            
-        </div>
-    </section>
-</main>
+                <form>
+                    <div class="item">
+                        <input required type="text" placeholder="Item name">
+                        <input required type="number" placeholder="Item id">
+                        <input required type="number" placeholder="Quantity">
+                        <select name="Category">
+                            <option value="Electronics">Electronics</option>
+                            <option value="Food">Food</option>
+                            <option value="Kitchen">Kitchen</option>
+                            <option value="Home Appliances">Home Appliances</option>
+                            <option value="Mobile">Mobile</option>
+                        </select>
+                        <input required type="number" placeholder="Price">
+                    </div>
+                    <div class="btn"><button type="submit">Add Item</button></div>
+                </form>
+            </div>
+
+            <div class="container2"></div>
+        </section>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
